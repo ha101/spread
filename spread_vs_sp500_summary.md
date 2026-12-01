@@ -3,15 +3,15 @@
 - Source series:
   - Brent/WTI prices from `all_data.js`
   - S&P 500 from FRED series `SP500`
-- Overlap window: 2016-11-28 to 2026-11-24
-- Overlap observations: 2463
+- Overlap window: 2016-12-01 to 2026-11-24
+- Overlap observations: 2460
 
 ## Correlations
 
-- Spread level vs S&P 500 level: 0.1681
-- Daily spread change vs same-day S&P 500 return: 0.0172
-- Daily spread change vs next-day S&P 500 return: -0.0494
-- Daily spread change vs previous-day S&P 500 return: 0.0474
+- Spread level vs S&P 500 level: 0.1662
+- Daily spread change vs same-day S&P 500 return: 0.0174
+- Daily spread change vs next-day S&P 500 return: -0.0495
+- Daily spread change vs previous-day S&P 500 return: 0.0476
 
 ## Notes
 
