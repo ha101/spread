@@ -23,10 +23,10 @@
 
 ### Dow Jones Industrial Average
 
-- Overlap window: 2016-12-01 to 2026-11-24
-- Overlap observations: 2460
-- Level correlation: 0.1779
-- Same-day return correlation: 0.0013
+- Overlap window: 2016-12-02 to 2026-11-24
+- Overlap observations: 2459
+- Level correlation: 0.1774
+- Same-day return correlation: 0.0012
 - Next-day return correlation: -0.0411
 
 ### VIX
