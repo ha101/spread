@@ -7,11 +7,11 @@
 
 ### S&P 500
 
-- Overlap window: 2016-12-12 to 2026-12-08
-- Overlap observations: 2462
-- Level correlation: 0.1773
-- Same-day return correlation: 0.0187
-- Next-day return correlation: -0.0473
+- Overlap window: 2016-12-16 to 2026-12-08
+- Overlap observations: 2458
+- Level correlation: 0.1756
+- Same-day return correlation: 0.0193
+- Next-day return correlation: -0.0477
 
 ### Nasdaq Composite
 
@@ -23,9 +23,9 @@
 
 ### Dow Jones Industrial Average
 
-- Overlap window: 2016-12-15 to 2026-12-08
-- Overlap observations: 2459
-- Level correlation: 0.1867
+- Overlap window: 2016-12-16 to 2026-12-08
+- Overlap observations: 2458
+- Level correlation: 0.1861
 - Same-day return correlation: 0.0036
 - Next-day return correlation: -0.0409
 
