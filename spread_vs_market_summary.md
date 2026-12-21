@@ -7,10 +7,10 @@
 
 ### S&P 500
 
-- Overlap window: 2016-12-19 to 2026-12-15
-- Overlap observations: 2462
-- Level correlation: 0.1766
-- Same-day return correlation: 0.0215
+- Overlap window: 2016-12-22 to 2026-12-15
+- Overlap observations: 2459
+- Level correlation: 0.1755
+- Same-day return correlation: 0.0214
 - Next-day return correlation: -0.0444
 
 ### Nasdaq Composite
