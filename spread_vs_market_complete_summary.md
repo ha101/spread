@@ -1,41 +1,41 @@
 # Brent/WTI Spread vs Market Indexes (Complete Case)
 
-- Spread window: 2016-12-23 to 2026-12-22
-- Spread observations: 2463
+- Spread window: 2016-12-28 to 2026-12-22
+- Spread observations: 2462
 
 ## Correlations By Series
 
 ### S&P 500
 
-- Overlap window: 2016-12-23 to 2026-12-22
-- Overlap observations: 2463
-- Level correlation: 0.1765
-- Same-day return correlation: 0.0229
+- Overlap window: 2016-12-28 to 2026-12-22
+- Overlap observations: 2462
+- Level correlation: 0.1762
+- Same-day return correlation: 0.0228
 - Next-day return correlation: -0.0441
 
 ### Nasdaq Composite
 
-- Overlap window: 2016-12-23 to 2026-12-22
-- Overlap observations: 2463
-- Level correlation: 0.1557
+- Overlap window: 2016-12-28 to 2026-12-22
+- Overlap observations: 2462
+- Level correlation: 0.1553
 - Same-day return correlation: 0.0285
-- Next-day return correlation: -0.0432
+- Next-day return correlation: -0.0433
 
 ### Dow Jones Industrial Average
 
-- Overlap window: 2016-12-23 to 2026-12-22
-- Overlap observations: 2463
-- Level correlation: 0.1867
-- Same-day return correlation: 0.0072
+- Overlap window: 2016-12-28 to 2026-12-22
+- Overlap observations: 2462
+- Level correlation: 0.1863
+- Same-day return correlation: 0.0071
 - Next-day return correlation: -0.0367
 
 ### VIX
 
-- Overlap window: 2016-12-23 to 2026-12-22
-- Overlap observations: 2463
-- Level correlation: -0.0774
-- Same-day return correlation: 0.0304
-- Next-day return correlation: -0.0150
+- Overlap window: 2016-12-28 to 2026-12-22
+- Overlap observations: 2462
+- Level correlation: -0.0778
+- Same-day return correlation: 0.0307
+- Next-day return correlation: -0.0149
 
 ## Notes
 
