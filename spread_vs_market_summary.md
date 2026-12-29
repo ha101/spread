@@ -7,9 +7,9 @@
 
 ### S&P 500
 
-- Overlap window: 2016-12-29 to 2026-12-22
-- Overlap observations: 2461
-- Level correlation: 0.1757
+- Overlap window: 2016-12-30 to 2026-12-22
+- Overlap observations: 2460
+- Level correlation: 0.1753
 - Same-day return correlation: 0.0228
 - Next-day return correlation: -0.0438
 
