@@ -23,9 +23,9 @@
 
 ### Dow Jones Industrial Average
 
-- Overlap window: 2016-12-29 to 2026-12-22
-- Overlap observations: 2461
-- Level correlation: 0.1857
+- Overlap window: 2016-12-30 to 2026-12-22
+- Overlap observations: 2460
+- Level correlation: 0.1853
 - Same-day return correlation: 0.0071
 - Next-day return correlation: -0.0364
 
